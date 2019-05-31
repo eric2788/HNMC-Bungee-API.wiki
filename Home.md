@@ -2,4 +2,6 @@
 
 參見: https://github.com/eric2788/HNMC-Core-API/wiki 
 
-請注意，HyperNiteMC-Core 的大部分 API, HyperNiteMC-Bungee 均沒有，這是因為 BungeeCord 本身有限的原因。
+請注意，HyperNiteMC-Core 的部分 API HyperNiteMC-Bungee 均沒有，這是因為 BungeeCord 自身API有限的原因。
+
+詳情可細閱 [Java文件](https://eric2788.github.io/HNMC-Bungee-API
